@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "710508134308",
+    "project_id": "pesanan---manda-snack",
+    "storage_bucket": "pesanan---manda-snack.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710508134308:android:7ad0cb6a4e8842f0e28b31",
+        "android_client_info": {
+          "package_name": "com.example.pos_app_mandasnack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDBrx2hXVUF7tnfQXbTedSXCgHa2KD3Hc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710508134308:android:dff32d1ceab650cae28b31",
+        "android_client_info": {
+          "package_name": "manda.snack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDBrx2hXVUF7tnfQXbTedSXCgHa2KD3Hc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710508134308:android:6ce0d5cb964e6f7ae28b31",
+        "android_client_info": {
+          "package_name": "pesanan_manda.snack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDBrx2hXVUF7tnfQXbTedSXCgHa2KD3Hc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
